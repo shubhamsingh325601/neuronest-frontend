@@ -7,7 +7,7 @@ services:
     branch: main
     autoDeployTrigger: checksPass
     buildCommand: npm ci && npm run build
-    startCommand: npx next start
+    startCommand: npm start
     healthCheckPath: /
     envVars:
       - key: NODE_VERSION
