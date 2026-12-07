@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: neuronestle-frontend
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    autoDeployTrigger: checksPass
+    buildCommand: npm ci && npm run build
+    startCommand: npx next start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
+      - key: API_BASE_URL
+        value: https://neuronest-backend-7733.onrender.com
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
+      - key: GOOGLE_SHEETS_WEBHOOK_URL
+        sync: false
