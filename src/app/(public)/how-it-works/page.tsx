@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import {
   ArrowRight,
-  Video,
+  Zap,
   FileCheck,
   CalendarCheck,
   TrendingUp,
@@ -18,9 +18,9 @@ import { MotionReveal } from "@/components/interactive/motion-reveal";
 import { howItWorksContent } from "@/content/how-it-works";
 
 export const metadata = createMetadata({
-  title: "How NeuroNest Works — Science-Backed Developmental Support",
+  title: "How NeuroNestle Works — Support from First Concern",
   description:
-    "Explore how NeuroNest works: from recording a simple 3-minute video of an everyday moment to receiving a personalised, human-reviewed developmental plan for your child.",
+    "Explore how NeuroNestle connects Help Now cards, Pattern-to-Plan two-week trials, the family-owned Child Passport, and the Whole-Child Compass.",
   path: "/how-it-works",
 });
 
@@ -28,7 +28,7 @@ export default function HowItWorksPage() {
   const { hero, breakdown, cta } = howItWorksContent;
 
   const iconMap: Record<string, React.ReactNode> = {
-    video: <Video size={24} className="text-[#E2775B]" />,
+    zap: <Zap size={24} className="text-[#E2775B]" />,
     "file-check": <FileCheck size={24} className="text-[#6E8261]" />,
     "calendar-check": <CalendarCheck size={24} className="text-[#C4922E]" />,
     "trending-up": <TrendingUp size={24} className="text-[#E2775B]" />,
@@ -85,7 +85,7 @@ export default function HowItWorksPage() {
                         {step.phase}
                       </span>
                       <div className="w-12 h-12 rounded-2xl bg-white shadow-xs flex items-center justify-center">
-                        {iconMap[step.iconType] || <Video size={24} className="text-[#E2775B]" />}
+                        {iconMap[step.iconType] || <Zap size={24} className="text-[#E2775B]" />}
                       </div>
                     </div>
                     <h3 className="text-2xl font-serif font-semibold text-[#332C26] mb-3">

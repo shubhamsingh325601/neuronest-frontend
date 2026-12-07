@@ -1,74 +1,74 @@
 export const forParentsContent = {
   hero: {
-    badge: "Empowering Parents & Caregivers",
-    heading: "Turn the Waiting Period into Active, Loving Support.",
-    script: "No diagnosis needed. No waiting list anxiety.",
+    badge: "Empowering Families & Children",
+    heading: "Support Starts on the Day Someone Notices — Not Years Later.",
+    script: "No diagnosis needed. Your family owns the record.",
     subhead:
-      "When you're waiting 12 to 24 months for an NHS autism or ADHD assessment, every week feels heavy. NeuroNest gives you practical, science-backed guidance today — reviewed by UK clinicians — so you can support your child right now.",
+      "Families wait far too long for formal assessments while schools and parents try to guess what helps. NeuroNestle brings home and school together around what actually works for your child today.",
     cta: {
-      label: "Join the Waitlist Below",
+      label: "Register Family Interest",
       href: "#join-waitlist",
     },
   },
 
   principles: {
-    script: "OUR PROMISE TO YOU",
-    heading: "Why Parents Lean on NeuroNest",
+    script: "OUR PROMISE TO FAMILIES",
+    heading: "Why Families Trust NeuroNestle",
     items: [
       {
         icon: "heart",
-        title: "Instinct First",
+        title: "Free via Your School",
         description:
-          "You are the true expert on your child. We simply provide clinical lenses to help decode behaviors and support what you already sense.",
+          "Parents at a subscribing school get Family Link completely free — including the shared plan, child picture check-ins, Child Passport, and Health Professional Summary.",
       },
       {
         icon: "shield-check",
-        title: "Alongside the NHS, Not Against It",
+        title: "You Own the Child Passport",
         description:
-          "NeuroNest reports and observations are built to clinical standards, making them valuable documentation to hand directly to your NHS pediatrician or SENCO.",
+          "Unlike traditional school logs that stay locked inside one school system, you control who sees your child's Passport and can withdraw access whenever you choose.",
       },
       {
         icon: "sparkles",
-        title: "Strengths-Led Learning",
+        title: "Your Child's Voice Included",
         description:
-          "We never view your child as a collection of deficits. We discover how their nervous system thrives and build routines around their genuine passions.",
+          "Simple picture check-ins let even young children share how their day went and what helped — with no reading required and no child account needed.",
       },
       {
         icon: "lock",
-        title: "Complete Video Privacy",
+        title: "Safe Boundaries, Always",
         description:
-          "Your family videos are never used for AI training, advertising, or public research. You maintain full ownership and can delete footage with 1 click.",
+          "NeuroNestle never diagnoses, screens, scores, or names a condition. Your child's data stays in the UK and is never used to train AI.",
       },
     ],
   },
 
   journey: {
-    script: "YOUR JOURNEY",
-    heading: "From Uncertainty to Confidence in 4 Steps",
+    script: "HOW IT WORKS AT HOME & SCHOOL",
+    heading: "From Daily Guesswork to Clear Evidence in 4 Steps",
     steps: [
       {
         step: "01",
-        title: "Capture a 3-Minute Video",
+        title: "One-Tap Morning & Moment Check-Ins",
         description:
-          "Pick a casual, everyday moment — building blocks, lunchtime, or putting shoes on. No unnatural test environments or clinic visits required.",
+          "At home, log a quick 30-second morning check on sleep, energy, and sensory load — while school staff see only helpful cues like 'low-energy day', never private family details.",
       },
       {
         step: "02",
-        title: "Clinician Framework Review",
+        title: "Help Now When Things Feel Hard",
         description:
-          "A licensed HCPC speech therapist or child development specialist analyzes communication cues, regulation strategies, and sensory preferences.",
+          "Any adult supporting your child opens a tailored 30-second card showing what to say, what to avoid, and what has calmed things down before.",
       },
       {
         step: "03",
-        title: "Receive Your Personalized Roadmap",
+        title: "Fair Two-Week Strategy Trials",
         description:
-          "Within 72 hours, get bite-sized micro-routines, transition scripts ('first-then' structures), and sensory accommodations tailored for your home.",
+          "Instead of repeating strategies that do not fit, school and home test one small adjustment for two weeks against clear rules — keep, change, or stop.",
       },
       {
         step: "04",
-        title: "Celebrate Micro-Milestones",
+        title: "Portable Passport & Health Summary",
         description:
-          "Track everyday wins in your companion app, participate in weekly parent reflection prompts, and adjust the plan as your child thrives.",
+          "Carry what works across every class change and school move, or share a concise two-page Health Professional Summary with your GP or assessment service.",
       },
     ],
   },
@@ -76,22 +76,22 @@ export const forParentsContent = {
   testimonials: [
     {
       quote:
-        "Theo used to have monumental meltdowns every morning when putting on his shoes. The sensory script and transition technique NeuroNest gave us reduced our morning tears by 90% in just two weeks.",
-      author: "Amara K.",
-      role: "Mum of Theo (age 6), Bristol",
+        "Starting a new class or a new school used to mean explaining everything from scratch. Having a Child Passport that moves with our child changes day one.",
+      author: "Parent Co-Design Feedback",
+      role: "UK Primary Family Questionnaire (95% found NeuroNestle useful)",
     },
     {
       quote:
-        "Being on an 18-month NHS waitlist felt paralyzing. NeuroNest didn't replace our doctor, but it gave us our sanity and practical routines back while we wait.",
-      author: "David & Sarah M.",
-      role: "Parents of Leo (age 4), Manchester",
+        "70% of parents and 74% of school staff told us in-the-moment strategies were their number one need — so we built the entire loop around what helps right now.",
+      author: "NeuroNestle Research",
+      role: "Survey of 39 UK school staff and parents, 2026",
     },
   ],
 
   form: {
-    badge: "Limited Autumn Cohort",
-    heading: "Join the Parent & Guardian Waitlist",
-    body: "We are onboarding families in curated cohorts to guarantee individualized clinician review. Secure early access and complimentary initial review by registering below.",
+    badge: "UK Pilot & Family Updates",
+    heading: "Register Family Interest",
+    body: "Join our family update list to hear when pilot schools and Family plans open in your area.",
     fields: {
       name: {
         label: "Your Name",
@@ -102,42 +102,42 @@ export const forParentsContent = {
         placeholder: "jamie@example.com",
       },
       childAge: {
-        label: "Child's Age (Optional)",
-        placeholder: "e.g., 4 years old",
+        label: "Child's Age / Year Group (Optional)",
+        placeholder: "e.g., Year 2 (age 6)",
       },
       concern: {
-        label: "What is your primary focus right now?",
+        label: "What support would help your family most right now?",
         options: [
-          "Waiting for an NHS assessment (Autism / ADHD)",
-          "Speech and communication delays",
-          "Emotional regulation and sensory sensitivity",
-          "Starting school / transition challenges",
-          "Exploring early developmental signs",
+          "Waiting for an NHS autism or ADHD assessment",
+          "Practical strategies for school and home transitions",
+          "Keeping support consistent across teachers and school moves",
+          "Sensory, sleep, or emotional regulation support",
+          "Building an evidence record for SENCo or GP reviews",
         ],
       },
     },
     submit: "Register Interest",
     pendingText: "Reserving your place...",
-    success: "You're on the list! Check your email shortly for your welcome guide.",
+    success: "Thank you — your interest is registered. We will keep you updated as NeuroNestle rolls out.",
     privacyNote:
-      "We respect your inbox. No spam, no unsolicited marketing. Encrypted under UK GDPR.",
+      "We respect your inbox. No spam, no unsolicited marketing. Handled under UK GDPR.",
   },
 
   faqs: [
     {
-      question: "Do I need a formal diagnosis or GP referral to start?",
+      question: "Do we need a formal diagnosis or GP referral to use NeuroNestle?",
       answer:
-        "No. You do not need any diagnosis, referral, or paperwork. NeuroNest is designed specifically to help families take positive, affirming action before, during, or after formal diagnosis.",
+        "No. NeuroNestle is designed to start from the first day an adult notices a child needs support — before, during, or regardless of any formal diagnostic pathway.",
     },
     {
-      question: "How long should my video be and what should it show?",
+      question: "What does it cost for parents?",
       answer:
-        "Just 3 to 5 minutes of normal daily life. We suggest activities like unstructured play, mealtime, or getting ready for bed. There is no 'correct' way for your child to behave.",
+        "Families at a subscribing school get Family Link completely free. Standalone Family Free, Family Plus, and free Family Access (for families on Universal Credit or free school meals) are planned for 2028.",
     },
     {
-      question: "Can I share this plan with our school or NHS pediatrician?",
+      question: "Can we share the record when moving schools or seeing a GP?",
       answer:
-        "Absolutely. All NeuroNest milestone summaries and clinician notes can be downloaded as a PDF to share with SENCOs, nursery leaders, health visitors, and NHS pediatricians.",
+        "Yes. Your family owns the Child Passport and can share it with a new school (even if they do not use NeuroNestle) or export a two-page Health Professional Summary for a GP or assessment team.",
     },
   ],
 };

@@ -1,108 +1,109 @@
 export const forCliniciansContent = {
   hero: {
-    badge: "Clinical Collaboration Network",
-    heading: "Empowering Families Together Before the Clinical Void.",
+    badge: "For UK Schools, SENCos & Clinical Reviewers",
+    heading: "Practical Support Today. Honest Evidence Every Fortnight.",
     subhead:
-      "NeuroNest brings together NHS-experienced speech therapists, occupational therapists, and psychologists to provide early intervention while statutory assessments are pending.",
+      "NeuroNestle brings together UK primary schools, SENCos, and HCPC-registered practitioners so any adult in the building can use signed-off strategies and see clearly what actually helped each child.",
     cta: {
-      label: "Register Clinical Interest",
+      label: "Register School or Clinical Interest",
       href: "#intake-form",
     },
-    imageAlt: "Clinician conducting a pediatric developmental observation session",
+    imageAlt: "School and clinical support planning session",
   },
 
   overview: {
-    tag: "Multidisciplinary Excellence",
-    heading: "Join the clinical team behind NeuroNest.",
-    body: "We're building a network of speech and language therapists, occupational therapists, psychologists, and paediatric specialists to review plans and support families. Access is admin-managed and vetted — this isn't an open sign-up. If you'd like to be considered as we onboard our first cohort ahead of launch, register your interest below and our clinical lead will be in touch.",
+    tag: "Schools, Practice Leads & Co-Design",
+    heading: "Built for real classrooms and clinical rigour.",
+    body: "Every strategy in NeuroNestle's library is reviewed and signed off by an HCPC-registered practitioner before pilot use, and our decision rules are pre-registered on the Open Science Framework. Schools get ready-to-use 30-second Help Now cards plus automatic Assess-Plan-Do-Review evidence — without adding teacher workload.",
     badges: [
-      { label: "HCPC Registered Only", icon: "♧" },
-      { label: "NHS-Experienced Clinicians", icon: "⊞" },
-      { label: "RCPCH-Aligned Frameworks", icon: "♧" },
+      { label: "OSF Pre-Registered Rules", icon: "♧" },
+      { label: "HCPC Signed-Off Library", icon: "⊞" },
+      { label: "SEND Code of Practice Fit", icon: "♧" },
     ],
   },
 
   standards: [
     {
-      title: "HCPC & Professional Registration",
-      desc: "All clinical reviewers must hold active registration with the HCPC, BPS, or equivalent UK statutory regulator.",
+      title: "HCPC Strategy Sign-Off",
+      desc: "Every strategy in the NeuroNestle library is reviewed and approved by an HCPC-registered Practice Lead before any child's data is used.",
     },
     {
-      title: "NHS Pediatric Experience",
-      desc: "Minimum 3 years of clinical practice in NHS child development teams, CAMHS, or pediatric neurodiversity services.",
+      title: "Pre-Registered Trial Rules",
+      desc: "Two-week strategy trials follow fixed decision rules pre-registered on the Open Science Framework (keep, change, or stop) — preventing post-hoc bias.",
     },
     {
-      title: "NICE Guideline Alignment",
-      desc: "Assessment frameworks and developmental recommendations conform strictly to NICE CG128, CG170, and NG87 standards.",
+      title: "SEND Graduated Approach",
+      desc: "Trials automatically produce dated Assess, Plan, Do, and Review evidence packs that save SENCo time in provision reviews and EHC requests.",
     },
     {
-      title: "Flexible Remote Caseload",
-      desc: "Review video observations asynchronously with structured, evidence-based rubrics. Ideal for portfolio careers.",
+      title: "Strict Non-Diagnostic Boundary",
+      desc: "NeuroNestle records everyday observations and strategy outcomes only. It never diagnoses, screens, scores, or prioritises children for referral.",
     },
   ],
 
   scopeOfPractice: [
     {
-      specialty: "Speech & Language Therapy",
-      focus: "Pragmatic communication, non-verbal signaling, gesture usage, and communicative intent during joint attention.",
+      specialty: "Primary Schools & SENCos",
+      focus: "30-second Help Now cards for any staff member, quiet-signal tracking, automatic termly impact reports, and equity checks by sex and ethnicity.",
     },
     {
-      specialty: "Occupational Therapy",
-      focus: "Sensory processing thresholds, vestibular/proprioceptive regulation, fine motor praxis, and self-care autonomy.",
+      specialty: "Educational & Child Psychology",
+      focus: "Co-designing and reviewing strategy libraries, single-case experimental design rules, and evaluating whole-child patterns across Body, Mind, Social, and Belonging.",
     },
     {
-      specialty: "Child & Educational Psychology",
-      focus: "Executive functioning, emotional co-regulation, transition friction reduction, and strengths-focused behavioral profiles.",
+      specialty: "Speech, Language & Occupational Therapy",
+      focus: "Everyday classroom and sensory adjustments, communication scripts, and practical regulation strategies any teaching assistant can follow.",
     },
     {
-      specialty: "Developmental Paediatrics",
-      focus: "Milestone trajectories, neurodevelopmental differential screening, and holistic child wellness oversight.",
+      specialty: "Assessment Providers & GPs (2028+)",
+      focus: "Parent-consented two-page Health Professional Summaries containing home, school, and child views alongside every strategy tried and its outcome.",
     },
   ],
 
   testimonial: {
-    name: "Dr. Elena Vance, DClinPsy",
-    position: "Lead Pediatric Neuropsychologist",
+    name: "Built With UK Schools & Families",
+    position: "39 Questionnaires & 3 Support Letters (December 2026)",
     quote:
-      "“NeuroNest bridges the distressing void parents experience while awaiting statutory assessment. By reviewing natural video moments rather than clinical lab trials, we see the authentic child.”",
+      "“74% of school staff chose in-the-moment strategies as their highest priority. NeuroNestle gives every adult in the classroom what works for that child in under 30 seconds.”",
     avatar: "/assets/neuronest-avatar.png",
   },
 
   form: {
-    badge: "Vetted Clinical Cohort",
-    heading: "Register Your Clinical Interest",
-    body: "Tell us a little about your clinical practice and registration. Our clinical lead reviews all credentials and will reach out to schedule an introductory dialogue.",
+    badge: "School Pilots & Clinical Network",
+    heading: "Register School or Clinical Interest",
+    body: "Whether you are a SENCo interested in our London pilot, a trust leader, or an HCPC-registered practitioner, share your details below.",
     fields: {
       name: {
-        label: "Full Name & Credentials",
-        placeholder: "Dr. Jordan Lee, MRCPCH / HCPC",
+        label: "Full Name & Role",
+        placeholder: "Jordan Lee, SENCo / Practice Lead",
       },
       email: {
         label: "Professional Email",
-        placeholder: "jordan.lee@nhs.net or clinic address",
+        placeholder: "jordan.lee@school.sch.uk or nhs.net",
       },
       specialty: {
-        label: "Primary Area of Clinical Practice",
+        label: "Your Role / Discipline",
         options: [
-          "Speech & Language Therapy (HCPC)",
-          "Occupational Therapy & Sensory Integration (HCPC)",
-          "Clinical / Educational Psychology (HCPC / BPS)",
-          "Paediatrics & Child Health (RCPCH / GMC)",
-          "Neurodevelopmental Specialist Nurse",
-          "Special Educational Needs Coordinator (SENCO)",
+          "Special Educational Needs Coordinator (SENCo)",
+          "Primary School Teacher / Senior Leader / MAT",
+          "Educational or Child Psychologist (HCPC / BPS)",
+          "Speech & Language Therapist (HCPC)",
+          "Occupational Therapist (HCPC)",
+          "Paediatrics / NHS Assessment Service",
         ],
       },
       experience: {
-        label: "Years of Post-Qualification Experience",
+        label: "Setting / Years of Experience",
         options: [
-          "3–5 years",
-          "5–10 years",
-          "10+ years",
+          "Primary school / Multi-academy trust",
+          "3–5 years clinical/SEND experience",
+          "5–10 years clinical/SEND experience",
+          "10+ years clinical/SEND experience",
         ],
       },
     },
-    submit: "Register Clinical Interest",
+    submit: "Register Interest",
     pendingText: "Submitting details...",
-    success: "Thank you for registering. Our clinical governance lead will review your details and contact you.",
+    success: "Thank you for registering. Our team will review your details and be in touch shortly.",
   },
 };

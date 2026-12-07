@@ -9,9 +9,9 @@ import { MotionReveal } from "@/components/interactive/motion-reveal";
 import { privacyContent } from "@/content/privacy";
 
 export const metadata = createMetadata({
-  title: "Trust, Ethics & Data Privacy — NeuroNest UK",
+  title: "Privacy, Children's Code & Safety — NeuroNestle UK",
   description:
-    "Learn about our clinical safeguarding standards, UK GDPR compliance, Caldicott Principles, and how we protect your family's videos and developmental records.",
+    "Learn about NeuroNestle's UK GDPR compliance, ICO Children's Code alignment, family-owned Child Passport, and strict non-diagnostic boundaries.",
   path: "/privacy",
 });
 

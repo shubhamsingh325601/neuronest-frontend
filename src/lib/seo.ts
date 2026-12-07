@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://neuronest.co.uk";
-export const SITE_NAME = "NeuroNest";
-export const DEFAULT_TITLE = "NeuroNest — Nurture, Support, Empower";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://neuronestle.co.uk";
+export const SITE_NAME = "NeuroNestle";
+export const DEFAULT_TITLE =
+  "NeuroNestle — Days, not years: from first concern to support in place";
 export const DEFAULT_DESCRIPTION =
-  "A science-backed, human-reviewed plan for your child's unique development — starting with a short video of an everyday moment. Built for parents and vetted clinicians in the UK.";
+  "NeuroNestle helps UK schools and families support neurodivergent children from the first day an adult is concerned, without waiting for a diagnosis.";
 
 interface SeoOptions {
   title?: string;

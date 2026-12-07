@@ -90,7 +90,7 @@ export function SiteFooter() {
 
       <div className="container footer-main">
         <div className="footer-col footer-col--brand">
-          <Link href="/" className="footer-brand" aria-label="NeuroNest home">
+          <Link href="/" className="footer-brand" aria-label="NeuroNestle home">
             <span className="brand__mark brand__mark--lg">
               <Image
                 src="/assets/icons/logo.png"

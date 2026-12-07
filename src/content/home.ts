@@ -1,104 +1,104 @@
 export const homeContent = {
   hero: {
-    eyebrow: "Trusted by parents. Loved by children.",
-    heading: "You know your child best.",
-    script: "We're here to support that instinct.",
+    eyebrow: "Built for UK primary schools & families — no diagnosis needed.",
+    heading: "Days, not years.",
+    script: "From first concern to support in place.",
     subhead:
-      "NeuroNest is a science-backed companion that helps you {understand}, {nurture}, and {empower} your child's unique potential — starting with a short video of an everyday moment.",
-    ctaPrimary: { label: "Take the First Step", href: "/for-parents" },
-    ctaSecondary: { label: "I'm a clinician", href: "/for-clinicians" },
+      "NeuroNestle helps schools and families {understand} what helps a child in the moment, {nurture} progress with fair two-week trials, and {empower} every adult — without waiting for a diagnosis.",
+    ctaPrimary: { label: "Explore for Families", href: "/for-parents" },
+    ctaSecondary: { label: "For Schools & Clinicians", href: "/for-clinicians" },
     badges: [
-      { key: "understand", label: "Understand", icon: "brain" },
-      { key: "nurture", label: "Nurture", icon: "hands" },
-      { key: "empower", label: "Empower", icon: "sprout" },
+      { key: "understand", label: "Help Now", icon: "brain" },
+      { key: "nurture", label: "Pattern-to-Plan", icon: "hands" },
+      { key: "empower", label: "Child Passport", icon: "sprout" },
     ],
-    quote: "The right support today shapes a confident tomorrow.",
+    quote: "Support should start on the day someone notices.",
     imageAlt: "A parent and child reading together in a cosy woven nest.",
   },
 
   empathy: {
-    heading: "Every child develops differently.",
-    script: "That's normal. That's beautiful.",
+    heading: "Every child waits too long for a label.",
+    script: "Support should not wait with them.",
     body: [
-      "If you're waiting for an NHS assessment, you already know the wait can stretch into months — sometimes longer. That wait doesn't have to be empty time.",
-      "NeuroNest gives you a personalised starting point now: a plan built around how your child's brain learns, reviewed by a real person, so you're doing something useful with today while the referral works its way through the system.",
+      "Across England, hundreds of thousands of children sit on neurodevelopmental waiting lists, spending ordinary school days with adults who want to help and do not know what will work.",
+      "NeuroNestle closes the loop between noticing, helping, testing, and handing over. Any adult gets child-specific guidance in 30 seconds, tests each strategy against fixed rules, and builds a portable Child Passport owned by the family.",
     ],
     pullQuote:
-      "We don't ask what's wrong with your child. We ask: how does this child's brain learn best?",
+      "We do not ask what is wrong with a child. We test what actually helps this child, in this setting, today.",
     pullQuoteLabel: "OUR GUIDING PRINCIPLE",
   },
 
   features: {
-    script: "FOUNDATIONAL CARE",
-    heading: "Designed with Care. Rooted in Science.",
+    script: "FOUR CONNECTED INNOVATIONS",
+    heading: "One Learning Loop Around Every Child.",
     items: [
       {
         icon: "brain",
         tint: "coral" as const,
-        title: "Science-Backed",
-        body: "Every plan is rooted in neuroscience, child-development research, and recognised clinical guidance, including NICE's early-support recommendations.",
+        title: "Help Now (30-Second Cards)",
+        body: "Immediate, child-specific guidance for whoever is there — a cover teacher, teaching assistant, lunchtime supervisor, or parent — ranked by what has helped before.",
       },
       {
         icon: "shield",
         tint: "sage" as const,
-        title: "Trusted Guidance",
-        body: "Built by people with real clinical and developmental expertise, and every plan is reviewed by a professional before it reaches you.",
+        title: "Pattern-to-Plan",
+        body: "Turns everyday observations and quiet signals into one small goal and a two-week trial, checked against pre-registered decision rules: keep, change, or stop.",
       },
       {
         icon: "person",
         tint: "gold" as const,
-        title: "Made for Real Life",
-        body: "Practical, personalised, and quick to act on — because parenting doesn't leave room for anything complicated.",
+        title: "Family & Child Voice Bridge",
+        body: "A portable Child Passport owned by the family, paired with simple picture check-ins for the child and a two-page Health Professional Summary.",
       },
       {
         icon: "sprout",
         tint: "coral" as const,
-        title: "For Every Child",
-        body: "Built for children with ADHD, Autism, and other neurodevelopmental differences — starting from their strengths, not a checklist of deficits.",
+        title: "Whole-Child Compass",
+        body: "Links Body, Mind, Social life, and Belonging across home and school using clear, explainable rules — with family privacy built in.",
       },
     ],
   },
 
   trust: {
-    label: "Trust & Ethics",
-    heading: "Your family's privacy and dignity stay yours.",
-    body: "We know you are trusting us with something tender: video glimpses into your private home and your honest parental concerns. We treat developmental records with clinical safeguarding rigor:",
+    label: "Trust, Safety & Boundaries",
+    heading: "Family ownership and children's privacy come first.",
+    body: "NeuroNestle records everyday observations and support strategies — it never diagnoses, screens, scores, or suggests any condition. Built around UK GDPR, the ICO Children's Code, and strict safeguarding:",
     items: [
-      "UK GDPR & Caldicott Principles Compliant",
-      "End-to-End Encrypted UK Data Custody",
-      "Zero Data Shared with Advertisers or Third Parties",
-      "Instant 1-Click Video Deletion Anytime",
+      "UK GDPR & ICO Children's Code Aligned",
+      "UK-Hosted & Encrypted Data Custody",
+      "Family Owns the Child Passport & Controls Access",
+      "No Child Data Used to Train AI",
     ],
     cta: {
-      label: "Read our Clinical & Privacy Governance",
+      label: "Read our Safety & Privacy Governance",
       href: "/privacy",
     },
   },
 
   closing: {
-    script: "You don't have to have all the answers.",
+    script: "You do not have to wait years for clarity.",
     heading:
-      "You just have to take the first step. We'll be here for the rest of the journey.",
+      "Start with what helps today, and carry what works into every classroom and new school.",
     items: [
       {
         icon: "heart",
-        title: "A caring community",
-        body: "Connect with other parents who get it, without judgment.",
+        title: "In-the-moment confidence",
+        body: "Practical cards so any adult in school or at home knows what to say and what to avoid.",
       },
       {
         icon: "chat",
-        title: "Expert support when you need it",
-        body: "Real answers from people who care, not just an FAQ page.",
+        title: "Evidence without extra admin",
+        body: "Assess, Plan, Do, and Review records are produced automatically from everyday trials.",
       },
       {
         icon: "lock",
-        title: "Private and safe, always",
-        body: "Your child's data is handled with the same care you'd want for them.",
+        title: "Private and family-owned",
+        body: "Families decide who sees the Child Passport and can withdraw access at any time.",
       },
     ],
     ctaCard: {
-      title: "Join thousands of parents nurturing brighter futures.",
-      cta: { label: "Join the Parent Waitlist", href: "/for-parents" },
+      title: "Bring NeuroNestle to your school or family.",
+      cta: { label: "Register Interest", href: "/for-parents" },
     },
   },
 };

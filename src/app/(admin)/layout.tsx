@@ -24,7 +24,7 @@ const inter = Inter({
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "NeuroNest Admin",
+  title: "NeuroNestle Admin",
   robots: { index: false, follow: false },
 };
 

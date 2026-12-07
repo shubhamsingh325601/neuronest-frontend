@@ -90,7 +90,7 @@ export function Hero() {
               priority
             />
 
-            <ul className="hero__pills" aria-label="What NeuroNest helps you do">
+            <ul className="hero__pills" aria-label="What NeuroNestle helps you do">
               {hero.badges.map((badge) => (
                 <li
                   key={badge.key}

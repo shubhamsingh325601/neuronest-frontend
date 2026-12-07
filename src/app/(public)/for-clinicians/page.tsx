@@ -76,7 +76,7 @@ export default function ForCliniciansPage() {
             <div className="text-center max-w-2xl mx-auto mb-16">
               <p className="script-line script-line--sm mb-2">Governance &amp; Quality</p>
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-[#332C26]">
-                Our Clinical Vetting Standards
+                Our Practice &amp; Safety Standards
               </h2>
             </div>
 
@@ -106,10 +106,10 @@ export default function ForCliniciansPage() {
               <div className="text-center max-w-xl mx-auto mb-10">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-[#566A4B] border border-[#EBDFD3] mb-2">
                   <Activity size={14} />
-                  <span>Multidisciplinary Review</span>
+                  <span>Built for Real Settings</span>
                 </div>
                 <h3 className="text-2xl font-serif font-semibold text-[#332C26]">
-                  Disciplines We Welcome
+                  Who Uses NeuroNestle
                 </h3>
               </div>
 
@@ -230,7 +230,7 @@ export default function ForCliniciansPage() {
                     disabled={isPending || state?.success}
                     className="w-full px-4 py-3 rounded-xl border border-[#EBDFD3] text-sm text-[#332C26] bg-[#FCF6F0] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#6E8261]/20 focus:border-[#6E8261]"
                   >
-                    <option value="" disabled>Select your specialty</option>
+                    <option value="" disabled>Select your role</option>
                     {form.fields.specialty.options.map((opt) => (
                       <option key={opt} value={opt}>{opt}</option>
                     ))}

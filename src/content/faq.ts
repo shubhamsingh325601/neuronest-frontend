@@ -3,8 +3,8 @@ export const faqContent = {
     badge: "Knowledge Base",
     heading: "Frequently Asked Questions",
     subhead:
-      "Clear answers regarding our clinical review process, video privacy, NHS pathways, and child developmental plans.",
-    searchPlaceholder: "Search questions or keywords (e.g., video, diagnosis, NHS)...",
+      "Clear answers on how NeuroNestle works for schools and families, our Open Science Framework trial rules, Child Passport ownership, and UK data protection.",
+    searchPlaceholder: "Search questions or keywords (e.g., Help Now, Passport, privacy)...",
   },
 
   heading: "Frequently asked questions",
@@ -12,81 +12,81 @@ export const faqContent = {
   categories: [
     "All",
     "Parents & Families",
-    "Assessment Pathway",
-    "Privacy & Videos",
+    "Schools & SENCos",
+    "Privacy & Safety",
     "Pricing & Access",
     "Clinical Governance",
   ],
 
   items: [
     {
-      question: "Do I need a formal diagnosis to start?",
+      question: "Do we need a formal diagnosis to start?",
       answer:
-        "No. Many parents come to us while they're still waiting for an assessment, or before they've sought one at all. NeuroNest works from how your child actually behaves and learns, not from a diagnostic label.",
+        "No. NeuroNestle starts on the first day an adult is concerned — without waiting for a referral or diagnosis. Support is based on what actually helps the child in everyday routines.",
       category: "Parents & Families",
     },
     {
-      question: "Does this replace NHS support or a formal assessment?",
+      question: "Is NeuroNestle a medical device or diagnostic tool?",
       answer:
-        "No — NeuroNest is a companion alongside the NHS pathway, not a replacement for it. If your child needs a formal diagnosis or clinical treatment, we'll always point you toward that route.",
-      category: "Assessment Pathway",
-    },
-    {
-      question: "Who reviews my child's plan?",
-      answer:
-        "A real, qualified professional reviews every plan before it reaches you — it's never AI-only. All reviewers hold active registration with statutory UK regulators such as HCPC or BPS.",
+        "No. NeuroNestle never diagnoses, screens for, scores, or suggests any condition, and never ranks or prioritises children for referral. It helps adults record support strategies tried and check whether they helped.",
       category: "Clinical Governance",
     },
     {
-      question: "How is our video used and stored?",
+      question: "How does Pattern-to-Plan decide whether a strategy helped?",
       answer:
-        "Only to build your plan, and only for as long as needed to do that. Videos are encrypted end-to-end within UK data custody and you can trigger instant 1-click deletion at any time.",
-      category: "Privacy & Videos",
+        "After a short baseline, the adult tries one agreed strategy for two weeks. Decision rules fixed in advance and pre-registered on the Open Science Framework classify the result as keep, change, or stop.",
+      category: "Schools & SENCos",
     },
     {
-      question: "What ages is NeuroNest for?",
+      question: "Who owns the Child Passport and who can see it?",
       answer:
-        "We're starting with children aged 3–12, when early support has the most impact — though we're listening to interest from parents of older children too.",
-      category: "Parents & Families",
+        "The family owns the Child Passport. Parents decide which school, teacher, or professional can view it, can withdraw access at any time, and can carry it to a new school even if that school does not use NeuroNestle.",
+      category: "Privacy & Safety",
     },
     {
-      question: "What does it cost?",
+      question: "Do teachers see private family details from home check-ins?",
       answer:
-        "Pricing isn't final yet. Join the waitlist and you'll be the first to know, plus receive complimentary early cohort benefits.",
+        "No. Privacy is built in by design. If a child had a difficult night, a teacher sees a simple planning prompt such as 'low-energy day' — never private home details.",
+      category: "Privacy & Safety",
+    },
+    {
+      question: "What does NeuroNestle cost for schools and families?",
+      answer:
+        "School plans start from £900 to £1,950 per year (with free one-term pilots for our first London pilot schools). Parents at a subscribing school always receive Family Link free of charge.",
       category: "Pricing & Access",
     },
     {
-      question: "What format should the video recording be?",
+      question: "How does NeuroNestle fit the SEND Code of Practice?",
       answer:
-        "Any standard smartphone video in MP4 or MOV format. You don't need high-end equipment or editing. We look for natural audio and visual interactions in everyday settings.",
-      category: "Privacy & Videos",
+        "Every two-week trial automatically generates a dated Assess, Plan, Do, and Review record of targets, strategies tried, and outcomes — saving SENCo time for review meetings and EHC needs assessments.",
+      category: "Schools & SENCos",
     },
     {
-      question: "Can I share the NeuroNest report with our school or NHS pediatrician?",
+      question: "Is child data used to train AI?",
       answer:
-        "Yes! Every report is generated as a structured, clinical-grade summary that parents are free to download and share with their child's SENCO, school, GP, or NHS assessment team.",
-      category: "Assessment Pathway",
+        "Never. Child data is never sold, shared for advertising, or used to train AI models. All data is hosted in the UK and reviewed against UK GDPR and the ICO Children's Code.",
+      category: "Privacy & Safety",
     },
     {
-      question: "How are clinician reviewers selected and verified?",
+      question: "Who reviews the strategies in NeuroNestle?",
       answer:
-        "Every clinician undergoes primary-source verification of their HCPC registration, enhanced DBS check, and clinical background in pediatric neurodevelopment.",
+        "Every strategy in the library is reviewed and signed off by an HCPC-registered Practice Lead before any pilot begins.",
       category: "Clinical Governance",
     },
     {
-      question: "How do I know what to record?",
+      question: "Do children create accounts or log in directly?",
       answer:
-        "Upon joining, you'll receive our simple Parent Video Guide with easy prompts (e.g. 3 minutes of block play, a snack time, or putting shoes on). No stressful staged scenarios.",
+        "No. Children never sign up or pay. Child voice uses simple picture check-ins ('How was today?') guided by an adult, designed around the ICO Children's Code.",
       category: "Parents & Families",
     },
   ],
 
   supportBanner: {
     heading: "Still have a question?",
-    body: "Our clinical and parent care team is here to help you navigate your journey with complete transparency.",
+    body: "Reach out to the NeuroNestle team for pilot enquiries, school pricing, or data governance questions.",
     cta: {
       label: "Email our team",
-      href: "mailto:hello@neuronest.co.uk",
+      href: "mailto:hello@neuronestle.co.uk",
     },
   },
 };

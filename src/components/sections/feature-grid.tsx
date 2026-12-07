@@ -36,7 +36,7 @@ export function FeatureGrid() {
 
         <ul
           className="feature-grid"
-          aria-label="Why parents choose NeuroNest"
+          aria-label="Why schools and families choose NeuroNestle"
         >
           {features.items.map((item, index) => (
             <MotionReveal

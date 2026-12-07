@@ -37,7 +37,7 @@ export function Clinicians() {
               </div>
 
               <Link href="/for-clinicians" className="neuronest-button !text-white">
-                <span>Explore Clinical Network</span>
+                <span>For Schools &amp; Clinicians</span>
                 <span className="neuronest-arrow">&rarr;</span>
               </Link>
             </div>

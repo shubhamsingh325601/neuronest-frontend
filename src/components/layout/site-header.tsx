@@ -25,7 +25,7 @@ export function SiteHeader() {
   return (
     <header className={cn("site-header", isOpen && "is-nav-open")} id="top">
       <div className="container site-header__inner">
-        <Link href="/" className="brand" aria-label="NeuroNest home">
+        <Link href="/" className="brand" aria-label="NeuroNestle home">
           <span className="brand__mark">
             <Image
               src="/assets/icons/logo.png"

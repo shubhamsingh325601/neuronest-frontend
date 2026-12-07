@@ -1,56 +1,56 @@
 export const privacyContent = {
   hero: {
-    badge: "Clinical Governance & Ethics",
-    heading: "Your Family's Privacy, Dignity, and Trust.",
+    badge: "Data Protection, Children's Code & Safety",
+    heading: "Family Ownership, Child Privacy, and Clinical Boundaries.",
     subhead:
-      "We understand that sharing video glimpses into your home requires immense trust. Here is our rigorous clinical safeguarding commitment.",
-    lastUpdated: "Last reviewed: September 2026",
+      "NeuroNestle handles sensitive information about children. Nothing goes live with a child's data until our Data Protection Impact Assessment, ICO registration, Cyber Essentials, and written MHRA software check are complete.",
+    lastUpdated: "Last reviewed: December 2026",
   },
 
   pillars: [
     {
-      title: "UK GDPR & Caldicott Principles",
+      title: "UK GDPR & ICO Children's Code",
       description:
-        "We handle every developmental observation and parental note under NHS Caldicott Guardian principles — ensuring information is shared only on a strictly justified need-to-know basis.",
+        "Designed around UK GDPR and the ICO Children's Code from the start, with explicit parental consent, role-based access, and UK-hosted encrypted storage.",
     },
     {
-      title: "End-to-End Encrypted UK Custody",
+      title: "Family-Owned Child Passport",
       description:
-        "All data and video assets are encrypted in transit (TLS 1.3) and at rest (AES-256) within ISO-27001 certified UK data centers. No data leaves the United Kingdom.",
+        "The family owns the Child Passport, controls which schools or services can view it, and can withdraw access at any time.",
     },
     {
-      title: "Zero Third-Party Sharing",
+      title: "No AI Training on Child Data",
       description:
-        "We do not monetize, sell, or license user information. Your videos are never used for commercial advertising or external model training.",
+        "We never sell user data, share with advertisers, or use any child's data to train AI models. Private home context stays private from school staff.",
     },
     {
-      title: "Instant 1-Click Video Deletion",
+      title: "Strict Non-Medical Boundary",
       description:
-        "Once your clinical report and developmental plan have been generated, you can permanently erase your video recordings from our servers with a single click.",
+        "NeuroNestle never diagnoses, screens, scores, or suggests any condition, and never analyses video, audio, or movement.",
     },
   ],
 
   safeguardingNotice: {
-    heading: "Clinical Safeguarding Commitment",
-    body: "All NeuroNest reviewing clinicians have undergone primary-source identity checks, Enhanced DBS screening, and pediatric safeguarding training in accordance with UK statutory guidance (Working Together to Safeguard Children).",
+    heading: "Intended Purpose & Safeguarding Commitment",
+    body: "NeuroNestle helps teachers and parents record the support strategies they try with a child and review, using rules agreed in advance, whether each strategy helped in each setting. It does not assess, diagnose, or prioritise children for any condition or service. Help Now cards never give advice on restraint — any risk of harm follows the school's own safeguarding procedure.",
   },
 
   sections: [
     {
       heading: "1. What We Collect and Why",
-      body: "We collect parent contact details, child age ranges, developmental areas of interest, and short video recordings provided voluntarily by parents. This information is utilized solely to compile your child's personalized developmental plan.",
+      body: "We collect adult contact details, child support targets, brief strategy logs, and parent/child check-ins strictly to deliver support strategies and produce the family-owned Child Passport and school review records.",
     },
     {
-      heading: "2. How Videos Are Reviewed",
-      body: "Videos are examined exclusively by verified HCPC-registered pediatric professionals. Reviewers work within secure, timed session containers where downloads or local file copies are strictly prevented.",
+      heading: "2. Separation of Home and School Privacy",
+      body: "Parents and school staff enter observations separately. Teachers see practical classroom cues (such as 'low-energy day'), while private home details remain strictly with the family.",
     },
     {
-      heading: "3. Retention & Deletion Rights",
-      body: "Parents retain absolute ownership over all uploaded footage. You may download your written developmental roadmap anytime, and request immediate, irreversible deletion of all video artifacts directly from your dashboard or via email request.",
+      heading: "3. Retention, Portability & Access Control",
+      body: "Families retain control over their Child Passport. You can export a two-page Health Professional Summary, carry your record to a new school, or revoke access and request deletion at any time.",
     },
     {
-      heading: "4. Contacting Our Data Governance Lead",
-      body: "If you have questions regarding our Caldicott compliance, data handling, or wish to exercise your statutory rights under UK GDPR, reach out directly to privacy@neuronest.co.uk.",
+      heading: "4. Contacting NeuroNestle Limited",
+      body: "NeuroNestle Limited (Company No. 17597342). For questions regarding UK GDPR, Data Protection Impact Assessments, or data rights, contact privacy@neuronestle.co.uk.",
     },
   ],
 };

@@ -36,7 +36,7 @@ export function LeadForms() {
       <Container>
         <MotionReveal>
           <SectionHeader
-            script="EARLY COHORT ENROLLMENT"
+            script="PILOTS & UPDATES"
             title="Take Your Next Step with Us"
             className="mb-12"
           />
@@ -56,7 +56,7 @@ export function LeadForms() {
                     href="/for-parents"
                     className="text-xs font-semibold text-[#C85F45] hover:underline inline-flex items-center gap-1"
                   >
-                    <span>Parent Guide</span>
+                    <span>Family Guide</span>
                     <ArrowRight size={12} />
                   </Link>
                 </div>
@@ -221,7 +221,7 @@ export function LeadForms() {
                     href="/for-clinicians"
                     className="text-xs font-semibold text-[#566A4B] hover:underline inline-flex items-center gap-1"
                   >
-                    <span>Clinician Info</span>
+                    <span>Schools &amp; Clinical</span>
                     <ArrowRight size={12} />
                   </Link>
                 </div>
@@ -323,7 +323,7 @@ export function LeadForms() {
                         }`}
                       >
                         <option value="" disabled>
-                          Select your specialty
+                          Select your role
                         </option>
                         {clinicianForm.fields.specialty.options.map((opt) => (
                           <option key={opt} value={opt}>

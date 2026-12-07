@@ -24,8 +24,8 @@ export function OrganizationJsonLd() {
       },
     },
     sameAs: [
-      "https://www.linkedin.com/company/neuronest",
-      "https://www.instagram.com/neuronest_uk",
+      "https://www.linkedin.com/company/neuronestle",
+      "https://www.instagram.com/neuronestle_uk",
     ],
   };
 
